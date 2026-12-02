@@ -1,9 +1,9 @@
 ---
 title: チャット、Grok Bot、Grok Build は別の道具
-description: Grok の名前が付いたものは、チャット、Grok Bot、Grok Build の 3 つあって、それぞれ別の道具です。質問したいだけならチャットで足ります。Bot は仕事を任せる別のアプリです。Build はターミナルと、画面の中とで場所が違います。混ぜて検索すると、どれを開けばいいか分かりません。
+description: Grok の名前が付いたものは、チャット、Grok Bot、Grok Build の 3 つあって、それぞれ別の道具です。質問したいだけならチャットで足ります。Bot は仕事を任せる別のアプリです。Build はデスクトップと、ターミナルと、画面の中で場所が違います。混ぜて検索すると、どれを開けばいいか分かりません。
 order: 6
 product: series
-last_verified: "2026-10-13"
+last_verified: "2026-12-03"
 source_url:
   - https://x.ai/news/grok-build-cli
   - https://x.ai/news/grok-bot-more-plans
@@ -14,6 +14,7 @@ source_url:
   - https://grokguide.jp
   - https://x.ai/news/x-subscription
   - https://x.ai/pricing
+  - https://grok.com/news/cursor-is-now-grok-build
 related:
   - grok-bot-cloud-computer
   - bot-uses-build
@@ -34,7 +35,7 @@ image_caption: チャットと Grok Bot と Grok Build は、同じ机に載っ�
 |---|---|---|---|
 | **チャット** | その場で質問して答えをもらう。会話が終われば終わり | grok.com、公式アプリ、X | 全員 |
 | **Grok Bot** | クラウドに自分用のコンピュータがある。仕事を任せられる相手で、チャットの前置きを保存するものではない | Grok Bot のアプリ、Cursor | 仕事を任せておきたい人 |
-| **Grok Build** | ファイルを触る、または画面の中でサイトやアプリを作る。場所によって別物 | ターミナル、または grok.com と公式アプリ | ファイルを触らせたい人、画面の中で作りたい人 |
+| **Grok Build** | ファイルを触る、または画面の中でサイトやアプリを作る。場所によって別物 | デスクトップ、ターミナル、grok.com と公式アプリ | ファイルを触らせたい人、画面の中で作りたい人 |
 
 </div>
 
@@ -67,9 +68,9 @@ Grok Bot が付くプランは、公式の書き方が日付で変わってい�
 
 Bot 用のプロンプトは、<a href="https://grokguide.jp" rel="external">grokguide.jp</a> にたくさんまとまっています。このサイトでは Bot のプロンプト集は作りません。作り方の形と、日本語で使うときの注意だけを書いています。
 
-## Grok Build: 場所が 2 つある
+## Grok Build: 場所が分かれる
 
-Grok Build という名前のものが、2 か所にあります。混ぜないでください。
+2026-10-13 まで、このページが分けていた場所は 2 つでした。ターミナルの grok と、grok.com の会話の中の Build です。2026-11-30 の発表で、Cursor のデスクトップアプリも Grok Build になりました。エディタと、今の会話は残ります。くわしくは <a href="/news/cursor-is-grok-build/">Cursor のアプリは Grok Build</a> に書きました。
 
 **ターミナルの grok** は、黒い画面で動きます。コードを読み、ファイルを書き換え、コマンドを実行します。自分の PC でも、Grok Bot のコンピュータでも入れられます。2026-05-25 の発表では、**SuperGrok と X Premium+** の人が使えるとあります。普通の X Premium では使えません。入れるときは公式のスクリプトです。
 
@@ -96,5 +97,6 @@ Windows は PowerShell で `irm https://x.ai/cli/install.ps1 | iex` です。最
 
 - 1 回きりの質問: **チャット**
 - 同じ指示を何度も出す、または仕事を任せておきたい: **Grok Bot**（別のアプリです。チャットの前置きを保存するものではありません）
+- 今まで Cursor のアプリで書いていた: **デスクトップの Grok Build**（2026-11-30 から。くわしくは <a href="/news/cursor-is-grok-build/">Cursor のアプリは Grok Build</a>）
 - 画面の中でサイトやアプリを作りたい: **grok.com か公式アプリの Build**（2026-08-19 の発表では全プラン。ターミナルの grok とは別です）
 - 自分の PC や Bot のコンピュータのファイルを触らせたい: **ターミナルの grok**
